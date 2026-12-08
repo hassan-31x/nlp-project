@@ -1,0 +1,171 @@
+{
+  "id": "065bd70cd4c6c83fbe80f8138b28ed5500f4e9af6c70465d38dec784d7fda39a",
+  "track": "en",
+  "question": "What cultural significance do lanterns like the ones shown in the image have in traditional marketplaces?",
+  "reference": "Lanterns like these often symbolize hospitality and are commonly used in traditional marketplaces for decoration and lighting, creating a warm and inviting atmosphere. They are particularly prevalent in Middle Eastern and North African cultures.",
+  "e4_bf16_answer": "Lanterns like the ones shown are often used in traditional marketplaces to create a warm and inviting atmosphere, symbolizing hospitality and cultural heritage. They are commonly seen in Middle Eastern and North African markets.",
+  "candidates": [
+    {
+      "system": "e4_greedy",
+      "answer": "Lanterns like the ones shown are often used in traditional marketplaces to create a warm and inviting atmosphere, symbolizing hospitality and cultural heritage. They are commonly seen in Middle Eastern and North African markets."
+    },
+    {
+      "system": "e4_beam4",
+      "answer": "Lanterns like the ones shown are often used in traditional marketplaces to create a warm and inviting atmosphere, symbolizing hospitality and cultural heritage. They are commonly seen in Middle Eastern and North African markets."
+    },
+    {
+      "system": "e4_samp8_s0",
+      "answer": "Lanterns like the ones shown are often used in traditional marketplaces to create a warm and inviting atmosphere, especially during evenings or during festivals. They reflect the region's love for intricate craftsmanship and decorative art."
+    },
+    {
+      "system": "e4_samp8_s1",
+      "answer": "Lanterns like these, often called 'fanous,' are traditionally used in Middle Eastern and North African cultures to decorate marketplaces, symbolize hospitality, and enhance the aesthetic appeal of the streets during festive or religious occasions."
+    },
+    {
+      "system": "e4_samp8_s2",
+      "answer": "Lanterns like the ones shown are often used in traditional markets to create a warm and inviting ambiance, and they symbolize hospitality and cultural heritage in many regions, particularly in the Middle East and North Africa."
+    },
+    {
+      "system": "e4_samp8_s3",
+      "answer": "Lanterns like these are often used in traditional marketplaces to create a warm, inviting ambiance and to highlight the cultural aesthetic of the region. They are also symbolic of hospitality and craftsmanship."
+    },
+    {
+      "system": "e4_samp8_s4",
+      "answer": "Lanterns like the ones shown are often used in traditional markets, particularly in North African and Middle Eastern cultures, to create an inviting ambiance and symbolize hospitality. They are frequently displayed in souks or marketplaces to enhance the visual appeal and cultural richness of the setting."
+    },
+    {
+      "system": "e4_samp8_s5",
+      "answer": "Lanterns like the ones shown in the image are commonly used in traditional marketplaces to create a warm and inviting ambiance, often symbolizing hospitality and cultural heritage."
+    },
+    {
+      "system": "e4_samp8_s6",
+      "answer": "Lanterns like the ones shown in the image are often used in traditional marketplaces to create a warm, inviting atmosphere and symbolize cultural heritage and craftsmanship. They are commonly displayed during festivals or special events in regions like North Africa and the Middle East."
+    },
+    {
+      "system": "e4_samp8_s7",
+      "answer": "Lanterns like the ones shown are often used in traditional markets to create a warm and inviting ambiance, especially in evening or dimly lit areas. They also reflect the rich craftsmanship and cultural heritage of regions like North Africa and the Middle East."
+    }
+  ],
+  "pairwise_f1": [
+    [
+      0.0,
+      1.0,
+      0.8591431975364685,
+      0.8154247403144836,
+      0.9299347996711731,
+      0.8718016147613525,
+      0.9054111242294312,
+      0.9304299354553223,
+      0.9113467931747437,
+      0.8967640995979309
+    ],
+    [
+      1.0,
+      0.0,
+      0.8591431975364685,
+      0.8154247403144836,
+      0.9299347996711731,
+      0.8718016147613525,
+      0.9054111242294312,
+      0.9304299354553223,
+      0.9113467931747437,
+      0.8967640995979309
+    ],
+    [
+      0.8591431975364685,
+      0.8591431975364685,
+      0.0,
+      0.7686113119125366,
+      0.8554913997650146,
+      0.8536112308502197,
+      0.8318739533424377,
+      0.8562747240066528,
+      0.8710135221481323,
+      0.8739870190620422
+    ],
+    [
+      0.8154247403144836,
+      0.8154247403144836,
+      0.7686113119125366,
+      0.0,
+      0.807322084903717,
+      0.8036718964576721,
+      0.8447244167327881,
+      0.7839409112930298,
+      0.803289532661438,
+      0.784192681312561
+    ],
+    [
+      0.9299347996711731,
+      0.9299347996711731,
+      0.8554913997650146,
+      0.807322084903717,
+      0.0,
+      0.867058277130127,
+      0.8999002575874329,
+      0.9050758481025696,
+      0.9113051891326904,
+      0.924793004989624
+    ],
+    [
+      0.8718016147613525,
+      0.8718016147613525,
+      0.8536112308502197,
+      0.8036718964576721,
+      0.867058277130127,
+      0.0,
+      0.860576331615448,
+      0.8781074285507202,
+      0.8664707541465759,
+      0.8737910389900208
+    ],
+    [
+      0.9054111242294312,
+      0.9054111242294312,
+      0.8318739533424377,
+      0.8447244167327881,
+      0.8999002575874329,
+      0.860576331615448,
+      0.0,
+      0.8661889433860779,
+      0.8791018724441528,
+      0.8800134062767029
+    ],
+    [
+      0.9304299354553223,
+      0.9304299354553223,
+      0.8562747240066528,
+      0.7839409112930298,
+      0.9050758481025696,
+      0.8781074285507202,
+      0.8661889433860779,
+      0.0,
+      0.8945353031158447,
+      0.8675420880317688
+    ],
+    [
+      0.9113467931747437,
+      0.9113467931747437,
+      0.8710135221481323,
+      0.803289532661438,
+      0.9113051891326904,
+      0.8664707541465759,
+      0.8791018724441528,
+      0.8945353031158447,
+      0.0,
+      0.9003373384475708
+    ],
+    [
+      0.8967640995979309,
+      0.8967640995979309,
+      0.8739870190620422,
+      0.784192681312561,
+      0.924793004989624,
+      0.8737910389900208,
+      0.8800134062767029,
+      0.8675420880317688,
+      0.9003373384475708,
+      0.0
+    ]
+  ]
+}
